@@ -1,450 +1,450 @@
 [
   {
     "ticker": "1519",
-    "lastPrice": 493.5,
-    "changePct": -2.28,
-    "volume": 2174047,
+    "lastPrice": 550.0,
+    "changePct": -1.79,
+    "volume": 1745861,
     "signal": "twstock 更新"
   },
   {
     "ticker": "1560",
-    "lastPrice": 710.0,
-    "changePct": -9.9,
-    "volume": 1764445,
+    "lastPrice": 739.0,
+    "changePct": -3.02,
+    "volume": 1432929,
     "signal": "twstock 更新"
   },
   {
     "ticker": "1590",
-    "lastPrice": 1050.0,
-    "changePct": 0.0,
-    "volume": 1652209,
+    "lastPrice": 977.0,
+    "changePct": 0.72,
+    "volume": 898077,
     "signal": "twstock 更新"
   },
   {
     "ticker": "1609",
-    "lastPrice": 31.35,
-    "changePct": -4.13,
-    "volume": 6150713,
+    "lastPrice": 27.65,
+    "changePct": -3.83,
+    "volume": 1785702,
     "signal": "twstock 更新"
   },
   {
     "ticker": "2049",
-    "lastPrice": 284.5,
-    "changePct": -5.95,
-    "volume": 2491680,
+    "lastPrice": 309.0,
+    "changePct": 1.98,
+    "volume": 8983317,
     "signal": "twstock 更新"
   },
   {
     "ticker": "2303",
-    "lastPrice": 98.4,
-    "changePct": -6.73,
-    "volume": 160347197,
+    "lastPrice": 91.5,
+    "changePct": -3.38,
+    "volume": 93181818,
     "signal": "twstock 更新"
   },
   {
     "ticker": "2308",
-    "lastPrice": 1130.0,
-    "changePct": -7.38,
-    "volume": 19976605,
+    "lastPrice": 1200.0,
+    "changePct": -2.83,
+    "volume": 25816341,
     "signal": "twstock 更新"
   },
   {
     "ticker": "2317",
-    "lastPrice": 235.0,
-    "changePct": -2.08,
-    "volume": 50712663,
+    "lastPrice": 223.0,
+    "changePct": -2.19,
+    "volume": 23049416,
     "signal": "twstock 更新"
   },
   {
     "ticker": "2324",
-    "lastPrice": 32.45,
-    "changePct": -2.41,
-    "volume": 24458315,
+    "lastPrice": 26.3,
+    "changePct": -2.05,
+    "volume": 39986776,
     "signal": "twstock 更新"
   },
   {
     "ticker": "2330",
-    "lastPrice": 2240.0,
-    "changePct": -0.88,
-    "volume": 45175145,
+    "lastPrice": 2260.0,
+    "changePct": -2.38,
+    "volume": 29037807,
     "signal": "twstock 更新"
   },
   {
     "ticker": "2345",
-    "lastPrice": 1380.0,
-    "changePct": -6.76,
-    "volume": 4127560,
+    "lastPrice": 1565.0,
+    "changePct": -9.01,
+    "volume": 5176911,
     "signal": "twstock 更新"
   },
   {
     "ticker": "2353",
-    "lastPrice": 29.2,
-    "changePct": -0.85,
-    "volume": 18229000,
+    "lastPrice": 28.3,
+    "changePct": -2.58,
+    "volume": 8689213,
     "signal": "twstock 更新"
   },
   {
     "ticker": "2356",
-    "lastPrice": 55.0,
-    "changePct": -2.48,
-    "volume": 15048881,
+    "lastPrice": 41.85,
+    "changePct": -2.67,
+    "volume": 13094762,
     "signal": "twstock 更新"
   },
   {
     "ticker": "2357",
-    "lastPrice": 867.0,
-    "changePct": -1.14,
-    "volume": 3153430,
+    "lastPrice": 798.0,
+    "changePct": -2.44,
+    "volume": 2611642,
     "signal": "twstock 更新"
   },
   {
     "ticker": "2359",
-    "lastPrice": 99.4,
-    "changePct": -6.67,
-    "volume": 1759150,
+    "lastPrice": 93.6,
+    "changePct": -1.47,
+    "volume": 8732644,
     "signal": "twstock 更新"
   },
   {
     "ticker": "2382",
-    "lastPrice": 300.0,
-    "changePct": -0.83,
-    "volume": 13181331,
+    "lastPrice": 270.0,
+    "changePct": -2.88,
+    "volume": 7310450,
     "signal": "twstock 更新"
   },
   {
     "ticker": "2395",
-    "lastPrice": 596.0,
-    "changePct": -5.25,
-    "volume": 2580929,
+    "lastPrice": 616.0,
+    "changePct": -3.45,
+    "volume": 1818671,
     "signal": "twstock 更新"
   },
   {
     "ticker": "2409",
-    "lastPrice": 27.25,
-    "changePct": -6.36,
-    "volume": 178538933,
+    "lastPrice": 26.0,
+    "changePct": -2.99,
+    "volume": 95454203,
     "signal": "twstock 更新"
   },
   {
     "ticker": "2449",
-    "lastPrice": 228.5,
-    "changePct": -8.05,
-    "volume": 15890448,
+    "lastPrice": 201.0,
+    "changePct": -3.83,
+    "volume": 40411324,
     "signal": "twstock 更新"
   },
   {
     "ticker": "2454",
-    "lastPrice": 3460.0,
-    "changePct": -6.86,
-    "volume": 13683054,
+    "lastPrice": 3850.0,
+    "changePct": -3.63,
+    "volume": 11881535,
     "signal": "twstock 更新"
   },
   {
     "ticker": "2467",
-    "lastPrice": 338.0,
-    "changePct": -9.99,
-    "volume": 1956338,
+    "lastPrice": 276.5,
+    "changePct": -3.66,
+    "volume": 859824,
     "signal": "twstock 更新"
   },
   {
     "ticker": "2468",
-    "lastPrice": 59.0,
-    "changePct": -2.96,
-    "volume": 50655831,
+    "lastPrice": 75.3,
+    "changePct": -0.53,
+    "volume": 51934127,
     "signal": "twstock 更新"
   },
   {
     "ticker": "3008",
-    "lastPrice": 4525.0,
-    "changePct": -9.68,
-    "volume": 2539944,
+    "lastPrice": 4425.0,
+    "changePct": -4.84,
+    "volume": 1410687,
     "signal": "twstock 更新"
   },
   {
     "ticker": "3017",
-    "lastPrice": 2565.0,
-    "changePct": -9.04,
-    "volume": 4368789,
+    "lastPrice": 2855.0,
+    "changePct": -6.24,
+    "volume": 2871279,
     "signal": "twstock 更新"
   },
   {
     "ticker": "3029",
-    "lastPrice": 113.0,
-    "changePct": -3.0,
-    "volume": 3669395,
+    "lastPrice": 151.5,
+    "changePct": 9.78,
+    "volume": 15233462,
     "signal": "twstock 更新"
   },
   {
     "ticker": "3035",
-    "lastPrice": 171.5,
-    "changePct": -9.97,
-    "volume": 7640708,
+    "lastPrice": 186.5,
+    "changePct": 1.91,
+    "volume": 25203539,
     "signal": "twstock 更新"
   },
   {
     "ticker": "3037",
-    "lastPrice": 800.0,
-    "changePct": -9.91,
-    "volume": 28735022,
+    "lastPrice": 788.0,
+    "changePct": -4.6,
+    "volume": 38510998,
     "signal": "twstock 更新"
   },
   {
     "ticker": "3081",
-    "lastPrice": 1890.0,
-    "changePct": -10.0,
-    "volume": 4869000,
+    "lastPrice": 1670.0,
+    "changePct": -8.74,
+    "volume": 6383000,
     "signal": "twstock 更新"
   },
   {
     "ticker": "3131",
-    "lastPrice": 1555.0,
-    "changePct": -8.53,
-    "volume": 456000,
+    "lastPrice": 1625.0,
+    "changePct": -6.34,
+    "volume": 217000,
     "signal": "twstock 更新"
   },
   {
     "ticker": "3189",
-    "lastPrice": 740.0,
-    "changePct": -9.98,
-    "volume": 18032272,
+    "lastPrice": 577.0,
+    "changePct": -6.94,
+    "volume": 26636887,
     "signal": "twstock 更新"
   },
   {
     "ticker": "3231",
-    "lastPrice": 168.5,
-    "changePct": -4.26,
-    "volume": 34590244,
+    "lastPrice": 164.0,
+    "changePct": -1.8,
+    "volume": 16184694,
     "signal": "twstock 更新"
   },
   {
     "ticker": "3260",
-    "lastPrice": 299.5,
-    "changePct": -5.82,
-    "volume": 7465000,
+    "lastPrice": 276.5,
+    "changePct": -1.95,
+    "volume": 3400000,
     "signal": "twstock 更新"
   },
   {
     "ticker": "3322",
-    "lastPrice": 9.15,
-    "changePct": -2.14,
-    "volume": 304000,
+    "lastPrice": 7.22,
+    "changePct": -2.7,
+    "volume": 193000,
     "signal": "twstock 更新"
   },
   {
     "ticker": "3324",
-    "lastPrice": 1170.0,
-    "changePct": -10.0,
-    "volume": 3108000,
+    "lastPrice": 920.0,
+    "changePct": -6.41,
+    "volume": 4505000,
     "signal": "twstock 更新"
   },
   {
     "ticker": "3406",
-    "lastPrice": 846.0,
-    "changePct": -9.9,
-    "volume": 8005920,
+    "lastPrice": 779.0,
+    "changePct": -5.23,
+    "volume": 7862908,
     "signal": "twstock 更新"
   },
   {
     "ticker": "3443",
-    "lastPrice": 6405.0,
-    "changePct": -9.98,
-    "volume": 3244074,
+    "lastPrice": 6730.0,
+    "changePct": 1.66,
+    "volume": 3782640,
     "signal": "twstock 更新"
   },
   {
     "ticker": "3529",
-    "lastPrice": 2025.0,
-    "changePct": -6.25,
-    "volume": 974000,
+    "lastPrice": 2595.0,
+    "changePct": 9.96,
+    "volume": 337000,
     "signal": "twstock 更新"
   },
   {
     "ticker": "3533",
-    "lastPrice": 1660.0,
-    "changePct": -8.79,
-    "volume": 1306661,
+    "lastPrice": 1640.0,
+    "changePct": -5.75,
+    "volume": 821900,
     "signal": "twstock 更新"
   },
   {
     "ticker": "3576",
-    "lastPrice": 16.4,
-    "changePct": 2.82,
-    "volume": 37357198,
+    "lastPrice": 15.4,
+    "changePct": -4.94,
+    "volume": 15134561,
     "signal": "twstock 更新"
   },
   {
     "ticker": "3583",
-    "lastPrice": 465.0,
-    "changePct": -9.18,
-    "volume": 806801,
+    "lastPrice": 467.0,
+    "changePct": -2.71,
+    "volume": 1006393,
     "signal": "twstock 更新"
   },
   {
     "ticker": "3605",
-    "lastPrice": 144.0,
-    "changePct": -10.0,
-    "volume": 7270568,
+    "lastPrice": 123.5,
+    "changePct": -1.59,
+    "volume": 32478642,
     "signal": "twstock 更新"
   },
   {
     "ticker": "3653",
-    "lastPrice": 5805.0,
-    "changePct": -10.0,
-    "volume": 2440971,
+    "lastPrice": 5100.0,
+    "changePct": -5.82,
+    "volume": 555908,
     "signal": "twstock 更新"
   },
   {
     "ticker": "3661",
-    "lastPrice": 2960.0,
-    "changePct": -6.92,
-    "volume": 2751691,
+    "lastPrice": 4220.0,
+    "changePct": 0.48,
+    "volume": 6120797,
     "signal": "twstock 更新"
   },
   {
     "ticker": "3706",
-    "lastPrice": 70.7,
-    "changePct": -2.75,
-    "volume": 5366702,
+    "lastPrice": 59.4,
+    "changePct": -2.78,
+    "volume": 3909651,
     "signal": "twstock 更新"
   },
   {
     "ticker": "3711",
-    "lastPrice": 572.0,
-    "changePct": -8.77,
-    "volume": 32029747,
+    "lastPrice": 579.0,
+    "changePct": -1.53,
+    "volume": 25233312,
     "signal": "twstock 更新"
   },
   {
     "ticker": "4721",
-    "lastPrice": 67.6,
-    "changePct": -2.03,
-    "volume": 350000,
+    "lastPrice": 57.7,
+    "changePct": -1.2,
+    "volume": 418000,
     "signal": "twstock 更新"
   },
   {
     "ticker": "4763",
-    "lastPrice": 42.55,
-    "changePct": -0.35,
-    "volume": 5064179,
+    "lastPrice": 33.3,
+    "changePct": -4.45,
+    "volume": 4165907,
     "signal": "twstock 更新"
   },
   {
     "ticker": "4908",
-    "lastPrice": 158.0,
-    "changePct": -7.33,
-    "volume": 1639000,
+    "lastPrice": 144.0,
+    "changePct": -4.64,
+    "volume": 1266000,
     "signal": "twstock 更新"
   },
   {
     "ticker": "4958",
-    "lastPrice": 394.0,
-    "changePct": -9.01,
-    "volume": 29806255,
+    "lastPrice": 406.5,
+    "changePct": -4.35,
+    "volume": 16176417,
     "signal": "twstock 更新"
   },
   {
     "ticker": "6196",
-    "lastPrice": 437.0,
-    "changePct": -9.34,
-    "volume": 1195027,
+    "lastPrice": 366.5,
+    "changePct": -4.18,
+    "volume": 1109798,
     "signal": "twstock 更新"
   },
   {
     "ticker": "6214",
-    "lastPrice": 176.5,
-    "changePct": -3.02,
-    "volume": 1940891,
+    "lastPrice": 188.5,
+    "changePct": 3.01,
+    "volume": 4175129,
     "signal": "twstock 更新"
   },
   {
     "ticker": "6230",
-    "lastPrice": 95.1,
-    "changePct": -3.94,
-    "volume": 50059,
+    "lastPrice": 82.6,
+    "changePct": -1.31,
+    "volume": 11371,
     "signal": "twstock 更新"
   },
   {
     "ticker": "6285",
-    "lastPrice": 182.5,
-    "changePct": -9.2,
-    "volume": 6680805,
+    "lastPrice": 207.0,
+    "changePct": -6.12,
+    "volume": 13320646,
     "signal": "twstock 更新"
   },
   {
     "ticker": "6290",
-    "lastPrice": 184.0,
-    "changePct": -9.58,
-    "volume": 4317000,
+    "lastPrice": 182.5,
+    "changePct": -3.95,
+    "volume": 3880000,
     "signal": "twstock 更新"
   },
   {
     "ticker": "6412",
-    "lastPrice": 58.4,
-    "changePct": -9.88,
-    "volume": 2807893,
+    "lastPrice": 56.6,
+    "changePct": 1.8,
+    "volume": 7010510,
     "signal": "twstock 更新"
   },
   {
     "ticker": "6414",
-    "lastPrice": 341.5,
-    "changePct": -2.01,
-    "volume": 681753,
+    "lastPrice": 320.5,
+    "changePct": -1.84,
+    "volume": 403699,
     "signal": "twstock 更新"
   },
   {
     "ticker": "6443",
-    "lastPrice": 23.6,
-    "changePct": 2.83,
-    "volume": 22589723,
+    "lastPrice": 27.0,
+    "changePct": -7.38,
+    "volume": 25844181,
     "signal": "twstock 更新"
   },
   {
     "ticker": "6488",
-    "lastPrice": 564.0,
-    "changePct": -8.89,
-    "volume": 18954000,
+    "lastPrice": 578.0,
+    "changePct": -3.99,
+    "volume": 7300000,
     "signal": "twstock 更新"
   },
   {
     "ticker": "6531",
-    "lastPrice": 648.0,
-    "changePct": -9.87,
-    "volume": 4448460,
+    "lastPrice": 553.0,
+    "changePct": -6.27,
+    "volume": 2958035,
     "signal": "twstock 更新"
   },
   {
     "ticker": "6669",
-    "lastPrice": 1650.0,
-    "changePct": -7.56,
-    "volume": 5733060,
+    "lastPrice": 1550.0,
+    "changePct": -5.49,
+    "volume": 4666869,
     "signal": "twstock 更新"
   },
   {
     "ticker": "6690",
-    "lastPrice": 182.0,
-    "changePct": -3.7,
-    "volume": 562000,
+    "lastPrice": 280.5,
+    "changePct": 10.0,
+    "volume": 495000,
     "signal": "twstock 更新"
   },
   {
     "ticker": "8099",
-    "lastPrice": 152.0,
-    "changePct": 5.92,
-    "volume": 878000,
+    "lastPrice": 187.5,
+    "changePct": -2.6,
+    "volume": 10551000,
     "signal": "twstock 更新"
   },
   {
     "ticker": "8299",
-    "lastPrice": 1560.0,
-    "changePct": -8.77,
-    "volume": 4829000,
+    "lastPrice": 1760.0,
+    "changePct": -4.09,
+    "volume": 2334000,
     "signal": "twstock 更新"
   },
   {
     "ticker": "8454",
-    "lastPrice": 228.5,
-    "changePct": -2.35,
-    "volume": 594709,
+    "lastPrice": 205.0,
+    "changePct": -3.07,
+    "volume": 322535,
     "signal": "twstock 更新"
   }
 ]
